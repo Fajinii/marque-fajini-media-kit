@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+2<html lang="fr">
+3<head>
+4    <meta charset="UTF-8">
+5    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+6    <style>
+7        .logo-carousel {
+8            width: 100%;
+9            overflow: hidden;
+10            background: #ffffff;
+11            padding: 20px 0;
+12            position: relative;
+13        }
+14
+15        .logo-track {
+16            display: flex;
+17            animation: scroll 20s linear infinite;
+18            width: fit-content;
+19        }
+20
+21        .logo-slide {
+22            display: flex;
+23            gap: 60px;
+24            padding: 0 30px;
+25        }
+26
+27        .logo-item {
+28            font-size: 24px;
+29            font-weight: 600;
+30            color: #333;
+31            white-space: nowrap;
+32            display: flex;
+33            align-items: center;
+34            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+35        }
+36
+37        @keyframes scroll {
+38            0% {
+39                transform: translateX(0);
+40            }
+41            100% {
+42                transform: translateX(-50%);
+43            }
+44        }
+45
+46        /* Pause au survol */
+47        .logo-carousel:hover .logo-track {
+48            animation-play-state: paused;
+49        }
+50
+51        /* Version responsive */
+52        @media (max-width: 768px) {
+53            .logo-item {
+54                font-size: 18px;
+55            }
+56            .logo-slide {
+57                gap: 40px;
+58            }
+59        }
+60    </style>
+61</head>
+62<body>
+63    <div class="logo-carousel">
+64        <div class="logo-track">
+65            <!-- Premier set de logos -->
+66            <div class="logo-slide">
+67                <div class="logo-item">French Mush</div>
+68                <div class="logo-item">Ecume Collagène</div>
+69                <div class="logo-item">Prozis</div>
+70                <div class="logo-item">JuneLab</div>
+71            </div>
+72            <!-- Duplication pour effet de boucle continue -->
+73            <div class="logo-slide">
+74                <div class="logo-item">French Mush</div>
+75                <div class="logo-item">Ecume Collagène</div>
+76                <div class="logo-item">Prozis</div>
+77                <div class="logo-item">JuneLab</div>
+78            </div>
+79        </div>
+80    </div>
+81</body>
+82</html>
+83
